@@ -1,0 +1,6 @@
+apiVersion: v2
+name: hms-backend
+description: Helm chart for the Hospital Management System Backend
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
